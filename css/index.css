@@ -1,0 +1,61 @@
+/* Nền trang */
+body {
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    font-family: "Segoe UI", sans-serif;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Navbar hiện đại */
+.navbar {
+    background: #ffffffcc !important; /* trắng mờ */
+    backdrop-filter: blur(10px);
+    padding: 12px 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo */
+.navbar-brand {
+    font-weight: 700;
+    font-size: 22px;
+    color: #4e73df !important;
+}
+
+/* Mục menu */
+.nav-link {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333 !important;
+    transition: 0.2s;
+}
+
+.nav-link:hover {
+    color: #4e73df !important;
+    transform: translateY(-1px);
+}
+
+/* Search box */
+.form-control {
+    border-radius: 10px;
+    border: 1px solid #d1d3e2;
+}
+
+.btn-outline-success {
+    border-radius: 10px;
+    border-color: #1cc88a;
+    color: #1cc88a;
+    transition: 0.2s;
+}
+
+.btn-outline-success:hover {
+    background: #1cc88a;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Để navbar luôn nổi */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
